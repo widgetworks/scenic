@@ -19,3 +19,4 @@ gemfiles/*.lock
 .DS_Store
 .ruby-version
 .vscode/
+.ruby-gemset
